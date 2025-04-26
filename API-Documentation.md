@@ -3,25 +3,24 @@
 ### Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats. 
 
 # API Endpoints: 
-### List of API endpoints with descriptions of their purpose. 
 
-#### 1. Google Maps API
-Base URL:
+## 1. Google Maps API
+### Base URL:
 No external base URL — Google Maps is integrated using the Google Maps SDK through FlutterFlow.
 
-Endpoint:
+### Endpoint:
 No direct API endpoint is used. The Google Maps widget pulls map data through the SDK.
 
-Full Path:
+### Full Path:
 N/A — SDK integration within the mobile app handles map rendering.
 
-Request Method:
+### Request Method:
 N/A
 
-Purpose:
+### Purpose:
 The Google Maps SDK is used to display a live, interactive map inside the app during a run. It tracks the user's current GPS location, updates a moving marker as the user runs, and allows real-time distance tracking based on the user's path.
 
-Request Format
+### Request Format
 Headers:
 
 No custom headers are required.
@@ -32,7 +31,7 @@ Google Maps API Key is embedded in the app configuration.
 
 The SDK automatically accesses the device’s current location (with user permission).
 
-Response Format
+### Response Format
 Body:
 N/A — All map rendering and updates happen inside the app’s interface through the SDK.
 The app tracks:
@@ -41,7 +40,7 @@ Real-time user location.
 
 Distance traveled (calculated within the app).
 
-Authentication:
+### Authentication:
 Authentication is handled through the embedded Google Maps API Key configured in the app settings (FlutterFlow -> Settings -> Integrations -> Google Maps).
 
 # Request and Response Formats: 
