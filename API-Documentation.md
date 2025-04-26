@@ -5,23 +5,21 @@
 # API Endpoints: 
 ### List of API endpoints with descriptions of their purpose. 
 
-1. Google Maps API
-
+#### 1. Google Maps API
 Base URL:
-https://maps.googleapis.com/maps/api
+No external base URL — Google Maps is integrated using the Google Maps SDK through FlutterFlow.
 
 Endpoint:
-/directions/json
-(or /geocode/json, /distanceMatrix/json, etc., depending on exactly what you are calling — see note below)
+No direct API endpoint is used. The Google Maps widget pulls map data through the SDK.
 
-Full Path Example:
-https://maps.googleapis.com/maps/api/directions/json?origin=START_LOCATION&destination=END_LOCATION&key=YOUR_API_KEY
+Full Path:
+N/A — SDK integration within the mobile app handles map rendering.
 
 Request Method:
-GET
+N/A
 
 Purpose:
-This API is used to track the user's running route by calculating distance, drawing a path (polyline) on the map, and updating the user's run progress in real-time.
+The Google Maps SDK is used to display a live, interactive map inside the app during a run. It tracks the user's current GPS location, updates a moving marker as the user runs, and allows real-time distance tracking based on the user's path.
 
 Request Format
 Headers:
@@ -30,25 +28,21 @@ No custom headers are required.
 
 Parameters:
 
-origin: Starting latitude and longitude.
+Google Maps API Key is embedded in the app configuration.
 
-destination: Ending latitude and longitude.
-
-key: Google Maps API key.
-
-(Other optional parameters depending on usage: mode=walking, waypoints, etc.)
+The SDK automatically accesses the device’s current location (with user permission).
 
 Response Format
-Body Example:
+Body:
+N/A — All map rendering and updates happen inside the app’s interface through the SDK.
+The app tracks:
 
-routes: Contains the polyline and detailed step-by-step route info.
+Real-time user location.
 
-distance: Estimated distance between start and end.
-
-duration: Estimated time to complete.
+Distance traveled (calculated within the app).
 
 Authentication:
-An API key (key parameter) is required and must be passed in the URL query parameters.
+Authentication is handled through the embedded Google Maps API Key configured in the app settings (FlutterFlow -> Settings -> Integrations -> Google Maps).
 
 # Request and Response Formats: 
 ### Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema. 
