@@ -1,9 +1,8 @@
-# API Documentation
 
-## Purpose: 
+# Purpose: 
 ### Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats. 
 
-## API Endpoints: 
+# API Endpoints: 
 ### List of API endpoints with descriptions of their purpose. 
 
 1. Google Maps API
@@ -51,9 +50,9 @@ duration: Estimated time to complete.
 Authentication:
 An API key (key parameter) is required and must be passed in the URL query parameters.
 
-## Request and Response Formats: 
+# Request and Response Formats: 
 ### Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema. 
 
-## Authentication: 
+# Authentication: 
 ### Description of any authentication mechanisms used (e.g. API keys and how they are managed).
 
