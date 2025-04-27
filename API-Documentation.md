@@ -65,4 +65,10 @@ The Google Maps SDK automatically requests map tiles and location data internall
 
 # Authentication: 
 ### Description of any authentication mechanisms used (e.g. API keys and how they are managed).
+## Google Maps API 
+The Google Maps API key is stored securely in the FlutterFlow project settings under Integrations > Google Maps.
+It authenticates the app's access to Google Maps services without requiring user sign-in.
+Key restrictions (based on platform and allowed APIs) are managed through the Google Cloud Console to protect the key from unauthorized use.
+
+
 
