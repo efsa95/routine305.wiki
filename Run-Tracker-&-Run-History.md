@@ -84,19 +84,35 @@ Pace
 
 ## Full Logic Visual Flow
 User opens Run Tracker Page
+
  ↓
+
 App initializes Page State Variables
+
  ↓
+
 User taps Start
+
  ↓
+
 Set isRunning = true, start timer, track locations
+
  ↓
+
 Periodically update distance, pace, and path
+
  ↓
+
 User taps Save
+
  ↓
+
 Create new document in Firestore (completedRuns)
+
  ↓
+
 Navigate to Run History
+
  ↓
+
 Display past runs
