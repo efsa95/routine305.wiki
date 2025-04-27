@@ -1,13 +1,18 @@
 Welcome to the fitForge wiki!
 
-Overview
+## Overview
 
-Project name:
+## Project name:
 
-Purpose: Provide a high-level overview of the project, including its goals and objectives.
+## Purpose: 
+(Provide a high-level overview of the project, including its goals and objectives.)
 
-Brief description:
+(brief description)
 
-Main features:
+## Main features:
 
-Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+## Technologies:
+Flutterflow (Frontend)
+Firebase (Backend user authentication and app analytics)
+Firestore (Backend storage of user credential and relevant information)
+Dart (Custom function for the app)
