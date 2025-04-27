@@ -12,7 +12,7 @@ Welcome to the fitForge wiki!
 ## Main features:
 
 ## Technologies:
-Flutterflow (Frontend)
-Firebase (Backend user authentication and app analytics)
-Firestore (Backend storage of user credential and relevant information)
-Dart (Custom function for the app)
+* Flutterflow (Frontend)
+* Firebase (Backend user authentication and app analytics)
+* Firestore (Backend storage of user credential and relevant information)
+* Dart (Custom function for the app)
