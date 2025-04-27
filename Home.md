@@ -1,6 +1,6 @@
-# Welcome to the fitForge wiki!
+# Welcome to the FitForge wiki!
 
-## Overview: What is FitForge
+## Overview: What is FitForge?
 
 ### Project name:
 
