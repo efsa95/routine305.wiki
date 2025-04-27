@@ -1,17 +1,17 @@
-Welcome to the fitForge wiki!
+# Welcome to the fitForge wiki!
 
-## Overview
+## Overview: What is FitForge
 
-## Project name:
+### Project name:
 
-## Purpose: 
+### Purpose: 
 (Provide a high-level overview of the project, including its goals and objectives.)
 
 (brief description)
 
-## Main features:
+### Main features:
 
-## Technologies:
+### Technologies:
 * Flutterflow (Frontend)
 * Firebase (Backend user authentication and app analytics)
 * Firestore (Backend storage of user credential and relevant information)
