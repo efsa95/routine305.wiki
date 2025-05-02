@@ -1,5 +1,5 @@
 Summary
-# ✅ Habit Tracker – Logic Behind the Scenes
+# Habit Tracker – Logic Behind the Scenes
 
 The **Habit Tracker** page in FitForge allows users to log daily health habits—such as running, drinking water, and lifting weights. The app tracks daily streaks and stores this data in Firestore, motivating users to build consistent routines.
 
