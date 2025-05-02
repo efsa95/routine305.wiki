@@ -1,5 +1,4 @@
-## Purpose
-Describe the user experience flow, including the navigation and interaction within the app.
+## Story Board
 
 ---
 
