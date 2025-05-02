@@ -1,3 +1,11 @@
-Metrics
+## Metrics Description – HEART Framework
 
-Metrics description - HEART framework Metrics collection (formerly METRICS.md)
+This section outlines how FitForge uses the HEART framework to measure success across five key user experience categories: Happiness, Engagement, Adoption, Retention, and Task Success.
+
+| **HEART Framework** | **Goals**                                                                 | **Signals**                                                                                     | **Metrics**                                                                                   |
+|---------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| **Happiness**        | User is able to reach their goals and progress fluidly                    | - Users can demonstrate their happiness via social media or our leaderboard branch              | - Goals that are set are achieved  <br> - Frequency and percentage of users reaching goals    |
+| **Engagement**       | User is creating workouts and using the app regularly to track progress   | - At least 1 workout created  <br> - Has used the app for two weeks                             | - Multiple workouts recorded <br> - Workout history checked regularly <br> - Longer completion times |
+| **Adoption**         | Users create accounts and sign up to use the app                          | - Users create accounts <br> - Users complete onboarding                                         | - Account creation count <br> - Onboarding completion rate                                   |
+| **Retention**        | Users return to the app each time they work out                           | - Consistent app usage from users                                                               | - Multiple logins per week <br> - Multiple workouts logged per week                          |
+| **Task Success**     | Users successfully track workouts and set/complete fitness goals           | - Users complete workouts without logging out early <br> - Users reach the final workout step   | - % of users logging workouts <br> - % of successful device connections                       |
